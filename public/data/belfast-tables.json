@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-09T23:55:47.046Z",
-  "table_count": 508,
+  "last_run": "2026-12-11T02:22:26.601Z",
+  "table_count": 509,
   "tables": {
     "ACILWHSCT": {
       "name": "Continuous Household Survey: Accidents/Illnesses at Work",
@@ -66565,6 +66565,92 @@
       "product": "Deaths",
       "product_code": "BDMD",
       "rows": 1824
+    },
+    "WMMLGD": {
+      "name": "Most pressing issues in day-to-day lives",
+      "updated": "2026-12-10",
+      "categories": {
+        "STATISTIC": {
+          "category": {
+            "index": "PER_16+",
+            "label": {
+              "PER_16+": "Percentage of people aged 16 and over"
+            },
+            "unit": {
+              "PER_16+": {
+                "decimals": 0,
+                "label": "%",
+                "position": "end"
+              }
+            }
+          },
+          "label": "Statistic"
+        },
+        "TLIST(A1)": {
+          "category": {
+            "index": "2025/26",
+            "label": {
+              "2025/26": "2025/26"
+            }
+          },
+          "label": "Financial Year"
+        },
+        "LGD2014": {
+          "category": {
+            "index": ["N09000001", "N09000002", "N09000003", "N09000004", "N09000005", "N09000006", "N09000007", "N09000008", "N09000009", "N09000010", "N09000011"],
+            "label": {
+              "N09000001": "Antrim and Newtownabbey",
+              "N09000002": "Armagh City, Banbridge and Craigavon",
+              "N09000003": "Belfast",
+              "N09000004": "Causeway Coast and Glens",
+              "N09000005": "Derry City and Strabane",
+              "N09000006": "Fermanagh and Omagh",
+              "N09000007": "Lisburn and Castlereagh",
+              "N09000008": "Mid and East Antrim",
+              "N09000009": "Mid Ulster",
+              "N09000010": "Newry, Mourne and Down",
+              "N09000011": "Ards and North Down"
+            }
+          },
+          "label": "Local Government District",
+          "link": {
+            "enclosure": [
+              {
+                "type": "application/geo+json",
+                "href": "https://ws-data.nisra.gov.uk/public/api.static/PxStat.Data.GeoMap_API.Read/450c0bbfce9cc5595a6142e35c589ba5"
+              }
+            ]
+          }
+        },
+        "MPI": {
+          "category": {
+            "index": ["1", "2", "3", "4", "5", "6", "7", "8"],
+            "label": {
+              "1": "Health",
+              "2": "Personal finances",
+              "3": "Access to public services",
+              "4": "Personal safety and crime",
+              "5": "The environment",
+              "6": "Social inequalities",
+              "7": "Education",
+              "8": "Any other pressing issue including 'none' or refused"
+            }
+          },
+          "label": "Most pressing issue"
+        }
+      },
+      "statistics": {
+        "PER_16+": "Percentage of people aged 16 and over"
+      },
+      "time": "TLIST(A1)",
+      "time_series": "2025/26",
+      "theme": "People and communities",
+      "theme_code": 70,
+      "subject": "Public attitudes",
+      "subject_code": 174,
+      "product": "Public priorities",
+      "product_code": "PAPP",
+      "rows": 88
     },
     "WORRYCRMHSCT": {
       "name": "NISCS: Worry about crime and personal safety",
